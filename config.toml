@@ -10,12 +10,22 @@ build_search_index = false
 
 theme = "apollo"
 
+# Syntax highlighting (Zola 0.22+). The apollo theme ships giallo-light.css / giallo-dark.css
+# for the "class" style, matching these themes.
 [markdown.highlighting]
-# Syntax highlighting (Zola >= 0.22). Themes: https://textmate-grammars-themes.netlify.app/
-theme = "nord"
+style = "class"
+light_theme = "github-light"
+dark_theme = "github-dark"
 
 [extra]
+# Header navigation links (none for now; required by the apollo theme)
+menu = []
+
 socials = [
     { name = "twitter", url = "https://twitter.com/oshothebig", icon = "twitter" },
     { name = "github", url = "https://github.com/oshothebig", icon = "github" },
 ]
+
+# Required by the apollo theme templates even when unused
+[extra.analytics]
+enabled = false
