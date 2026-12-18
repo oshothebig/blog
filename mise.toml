@@ -1,0 +1,6 @@
+[settings]
+lockfile = true
+
+[tools]
+# Keep in sync with the ZOLA_VERSION environment variable in Cloudflare Pages.
+zola = "0.22.1"
