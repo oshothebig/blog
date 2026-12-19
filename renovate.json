@@ -2,5 +2,13 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "matchDepNames": ["zola"],
+      "prBodyNotes": [
+        "マージ前に Cloudflare Pages の `ZOLA_VERSION` も更新してください。"
+      ]
+    }
   ]
 }
