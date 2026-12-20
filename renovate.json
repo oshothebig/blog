@@ -3,6 +3,16 @@
   "extends": [
     "config:recommended"
   ],
+  "git-submodules": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "Theme submodule tracks upstream main; only open PRs when approved from the Dependency Dashboard",
+      "matchManagers": ["git-submodules"],
+      "dependencyDashboardApproval": true
+    }
+  ],
   "customManagers": [
     {
       "customType": "regex",
