@@ -10,8 +10,8 @@ build_search_index = false
 
 theme = "apollo"
 
-# Syntax highlighting (Zola 0.22+). The apollo theme ships giallo-light.css / giallo-dark.css
-# for the "class" style, matching these themes.
+# Syntax highlighting. With the "class" style, Zola generates giallo-light.css / giallo-dark.css
+# in the output directory and the apollo theme loads them.
 [markdown.highlighting]
 style = "class"
 light_theme = "github-light"
