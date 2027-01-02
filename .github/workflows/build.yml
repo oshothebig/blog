@@ -13,7 +13,7 @@ jobs:
         with:
           submodules: recursive
 
-      - uses: jdx/mise-action@v5.8.0
+      - uses: jdx/mise-action@v5.9.1
 
       - name: Build
         run: zola build
