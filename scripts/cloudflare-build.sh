@@ -3,7 +3,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-releases depName=jdx/mise
-MISE_VERSION=v2026.12.21
+MISE_VERSION=v2027.1.1
 
 release_url="https://github.com/jdx/mise/releases/download/$MISE_VERSION"
 asset="mise-$MISE_VERSION-linux-x64"
